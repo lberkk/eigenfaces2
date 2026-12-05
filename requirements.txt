@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pillow
+scikit-learn
+jupyter
+opencv-python<5
